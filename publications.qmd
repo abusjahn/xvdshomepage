@@ -1,0 +1,7 @@
+---
+title: "Publications"
+---
+
+Generated from `references.bib` and grouped by year (see `scripts/build-publications.R`). To add a publication, edit the bib file and re-render.
+
+{{< include _publications.md >}}

@@ -1,0 +1,19 @@
+---
+title: "Andreas Busjahn"
+about:
+  template: jolla
+  image: images/profile.png
+  links:
+    - icon: envelope
+      text: Email
+      href: mailto:a.busjahn@xrayvalleydatascience.de
+    - icon: github
+      text: GitHub
+      href: https://github.com/abusjahn
+---
+
+Welcome to xrayvalley datascience, owned and operated by Dr. Andreas Busjahn. 
+
+
+
+See my [publications](publications.qmd) or read the [blog](blog.qmd).

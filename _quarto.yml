@@ -1,0 +1,31 @@
+project:
+  type: website
+  output-dir: docs
+  pre-render: Rscript scripts/build-publications.R
+
+website:
+  title: "xrayvalley datascience"
+  navbar:
+    left:
+      - href: index.qmd
+        text: Home
+      - href: publications.qmd
+        text: Publications
+      - href: blog.qmd
+        text: Blog
+      - href: about.qmd
+        text: About
+    right:
+      - icon: github
+        href: https://github.com/abusjahn
+      - icon: rss
+        href: blog.xml
+  page-footer: "© 2026 Andreas Busjahn. Built with Quarto."
+
+format:
+  html:
+    theme:
+      light: cosmo
+      dark: darkly
+    css: styles.css
+    toc: true

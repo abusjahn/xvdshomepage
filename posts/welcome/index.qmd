@@ -1,0 +1,11 @@
+---
+title: "Welcome to my blog"
+author: "Andreas Busjahn"
+date: "2026-12-12"
+categories: [news]
+description: "Transitions from HealthTwiSt"
+---
+
+Welcome to the new home of my professional services as a data scientist / data janitor. Currently I am in the process of transitioning from HealthTwiSt GmbH into my new venture.
+Why xrayvalley datascience? My neighborhood has the name Röntgental in reference to Gustav Röntgen, I took the name rather literally as xray valley.
+

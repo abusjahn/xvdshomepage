@@ -1,0 +1,7 @@
+/.quarto/
+/_freeze/
+/docs/
+*.html
+.Rproj.user
+
+**/*.quarto_ipynb

@@ -1,0 +1,10 @@
+---
+title: "A post with code"
+date: "2026-12-13"
+categories: [code]
+description: "Example with an executable cell."
+---
+
+```{r}
+summary(cars)
+```
