@@ -18,8 +18,8 @@ website:
     right:
       - icon: github
         href: https://github.com/abusjahn
-      - icon: rss
-        href: blog.xml
+      # - icon: rss
+      #   href: blog.xml
   page-footer: "© 2026 Andreas Busjahn. Built with Quarto."
 
 format:
