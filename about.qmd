@@ -8,5 +8,8 @@ D-16341 Panketal, Heinestr. 18
 +49 172 3957424
 
 
-## Experience
 More than 20 years of experience in providing professional services in the field of data science
+
+Assistance in research and development by sample size estimation, planning and conducting statistical evaluation, data visualizations, and exploratory data mining
+
+Customized seminars on statistical analyses and machine learning as well as introductory classes in the use of R, a standard tool in scientific data analytics
