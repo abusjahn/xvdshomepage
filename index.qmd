@@ -1,5 +1,5 @@
 ---
-title: "Andreas Busjahn"
+title: "xrayvalley datascience"
 about:
   template: jolla
   image: images/profile.png
@@ -12,8 +12,29 @@ about:
       href: https://github.com/abusjahn
 ---
 
-Welcome to xrayvalley datascience, owned and operated by Dr. Andreas Busjahn. 
+```{=html}
+<style>
+body {
+  background-image: url("images/ws_ridges2.jpg");
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+  background-repeat: no-repeat;
+}
+#quarto-content {
+  background-color: rgba(255, 255, 255, 0.45);
+  border-radius: 8px;
+  padding: 1rem 2rem;
+}
+</style>
+```
 
+Welcome to xrayvalley datascience, owned and operated by Dr. Andreas Busjahn 
 
+More than 20 years of experience in providing professional services in the field of data science
+
+Assistance in research and development by sample size estimation, planning and conducting statistical evaluation, data visualizations, and exploratory data mining
+
+Customized seminars on statistical analyses and machine learning as well as introductory classes in the use of R, a standard tool in scientific data analytics
 
 See my [publications](publications.qmd) or read the [blog](blog.qmd).

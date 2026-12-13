@@ -1,1 +1,44 @@
 /* Custom styles */
+
+/* Global text and title sizes */
+#quarto-content {
+  font-size: 1.3rem;
+}
+#quarto-content h1.title,
+#quarto-content .about-entity .about-name,
+#quarto-content .title {
+  font-size: 4rem;
+  line-height: 1.1;
+}
+
+/* Blog post title section background */
+#title-block-header.quarto-title-block:has(.quarto-title-meta) {
+  background-image: url("images/chart.png");
+  background-size: cover;
+  background-position: center;
+  border-radius: 8px;
+  padding: 1.5rem 2rem;
+  margin-bottom: 1.5rem;
+}
+
+/* Light mode: title text color */
+body.quarto-light #title-block-header.quarto-title-block:has(.quarto-title-meta),
+body.quarto-light #title-block-header.quarto-title-block:has(.quarto-title-meta) h1.title,
+body.quarto-light #title-block-header.quarto-title-block:has(.quarto-title-meta) .quarto-title-meta,
+body.quarto-light #title-block-header.quarto-title-block:has(.quarto-title-meta) .quarto-title-meta-heading,
+body.quarto-light #title-block-header.quarto-title-block:has(.quarto-title-meta) .quarto-title-meta-contents,
+body.quarto-light #title-block-header.quarto-title-block:has(.quarto-title-meta) .description {
+  color: #8B4500;
+}
+
+/* About-page link buttons (Email, GitHub) */
+.quarto-about-jolla .about-link {
+  background-color: rgba(255, 255, 255, 0.85);
+  color: #8B4500;
+  border: 2px solid #8B4500;
+  border-radius: 6px;
+}
+.quarto-about-jolla .about-link:hover {
+  background-color: #8B4500;
+  color: #ffffff;
+}
