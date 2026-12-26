@@ -9,6 +9,8 @@ website:
     left:
       - href: index.qmd
         text: Home
+      - href: seminars.qmd
+        text: Seminars
       - href: publications.qmd
         text: Publications
       - href: blog.qmd
