@@ -1,10 +1,80 @@
 [
   {
+    "objectID": "seminars.html",
+    "href": "seminars.html",
+    "title": "Seminars on R and statistics",
+    "section": "",
+    "text": "You want to better understand data analysis or want do it yourself? Learn basics and advanced topics of statistics. Get a head-start in the use of R, the Swiss army knife of data science.\nUnderstanding statistical results or conducting analyses in-house requires competences. We provide customized seminars on basic and advanced statistical analyses as well as introductory classes in the use of R, a script language becoming increasingly the standard tool in scientific data analytics. These seminars provide basic knowledge on descriptive statistics and hypothesis testing. Topics covered typically include:\n\nSignificance / Power / sample size\nOutlier / data checks\nClassification levels / scales\nCross-tables\nNormal distribution\nMeans and deviations\nTests for mean differences\nOne- vs. two-tailed significance\nANOVA\nCorrelation / regression\nLogistic regression\n\nOur activities in this area included statistics seminars and programming lessons for PhD-students at various universities in Berlin as well as the Max-Delbrück-Center, as well as in-house seminars for biotech companies. For MPlus GmbH, we provide support in the applied bioinformatics training course with 6-weeks of condensed statistics theory and application in R as well as a introduction to Machine Learning.\nAndreas Busjahn is guest lecturer at the Berliner Hochschule für Technik as well as the akkon Hochschule für Humanwissenschaften in Berlin."
+  },
+  {
+    "objectID": "posts/welcome/index.html",
+    "href": "posts/welcome/index.html",
+    "title": "Welcome to my blog",
+    "section": "",
+    "text": "Welcome to the new home of my professional services as a data scientist / data janitor. Currently I am in the process of transitioning from HealthTwiSt GmbH into my new venture. Why xrayvalley datascience? My neighborhood has the name Röntgental in reference to Gustav Röntgen, I took the name rather literally as xray valley."
+  },
+  {
+    "objectID": "data-analytics.html",
+    "href": "data-analytics.html",
+    "title": "Data analytics",
+    "section": "",
+    "text": "We are strongly devoted to the principles of reproducible research: every step of the analysis, from data import over transformations up to publication-ready tables and figures, is fully traceable and based on R scripts.\nGet in touch"
+  },
+  {
+    "objectID": "data-analytics.html#study-preparation",
+    "href": "data-analytics.html#study-preparation",
+    "title": "Data analytics",
+    "section": "Study preparation",
+    "text": "Study preparation\nBefore any data is generated, hypotheses need to be formulated in a way that leads to a clear decision path. Based on these hypotheses, a statistical analysis plan for hypothesis testing is to be developed. This step unfortunately is often skipped in academic research, leading to statistical fishing expeditions and ‘p-hacking’ in attempts to find ‘significance’ and resulting in non-reproducible findings. To overcome these problems, detailed statistical analysis plans and pre-registration are increasingly demanded by funding agencies. Procedures that are standard in clinical trials are finding their way into basic research.\nOnce the statistical analyses have been defined, sample size for data acquisition needs to be estimated. We provide this service as an independent partner, as often required by ethics committees. This includes counseling as well as computations based either on theoretical assumptions or simulation approaches."
+  },
+  {
+    "objectID": "data-analytics.html#statistical-analyses",
+    "href": "data-analytics.html#statistical-analyses",
+    "title": "Data analytics",
+    "section": "Statistical analyses",
+    "text": "Statistical analyses\nData analysis usually starts with descriptive statistics. This includes informative figures for inspection, detection of errors and extreme values, and forms the basis of later plausibility checks for statistical results tables. Tables, formatted ready for publishing, are another integral part of data description.\nBased on hypotheses and statistical analysis plan, hypothesis testing with classical statistical methods or highly complex bioinformatic approaches turns raw data into actionable information. This may, for example, be a group comparison to find risk factors or treatment effects, evaluation of diagnostic properties for biomarkers or new technology, or disentangling interactions in complex systems.\nThis part of the analysis can be prepared while data is still being acquired. This allows for customization of output formats and timely delivery of results.\nFor recurring analyses, e.g. in the context of quality management, the whole process can be fully automated, allowing for pre-scheduled report generation as well as group-specific customization. This has been implemented together with samedi for DeGIR, providing almost 300 radiology departments with bespoke comparative analysis against the overall pool."
+  },
+  {
+    "objectID": "data-analytics.html#data-mining-machine-learning",
+    "href": "data-analytics.html#data-mining-machine-learning",
+    "title": "Data analytics",
+    "section": "Data mining / machine learning",
+    "text": "Data mining / machine learning\nData analysis does not stop at hypothesis testing; usually there is a wealth of information that may guide future hypothesis generation. If learning from the data is more important than testing for significance, machine learning approaches may be a suitable alternative to more conventional statistical tests. We assist you in finding the right methods, computation of models, as well as in achieving explainability by increasing transparency of AI models and translation of rather obscure technical output into interpretable language.\nApproaches we have been applying successfully in the past focus on decision trees, e.g. regression trees or random forests."
+  },
+  {
+    "objectID": "about.html",
+    "href": "about.html",
+    "title": "About",
+    "section": "",
+    "text": "xrayvalley datascience Owner Dr. Andreas Busjahn\nD-16341 Panketal, Heinestr. 18\n+49 172 3957424"
+  },
+  {
+    "objectID": "about.html#privacy-policy",
+    "href": "about.html#privacy-policy",
+    "title": "About",
+    "section": "Privacy Policy:",
+    "text": "Privacy Policy:\nDiese Datenschutzerklärung soll die Nutzer dieser Website gemäß Bundesdatenschutzgesetz und Telemediengesetz über die Art, den Umfang und den Zweck der Erhebung und Verwendung personenbezogener Daten durch den Websitebetreiber informieren. Der Websitebetreiber nimmt Ihren Datenschutz sehr ernst und behandelt Ihre personenbezogenen Daten vertraulich und entsprechend der gesetzlichen Vorschriften. Bedenken Sie, dass die Datenübertragung im Internet grundsätzlich mit Sicherheitslücken bedacht sein kann. Ein vollumfänglicher Schutz vor dem Zugriff durch Fremde ist nicht realisierbar."
+  },
+  {
+    "objectID": "blog.html",
+    "href": "blog.html",
+    "title": "Blog",
+    "section": "",
+    "text": "Welcome to my blog\n\n\n\nnews\n\n\n\n\nTransitions from HealthTwiSt\n\n\n\n\n\n\nDec 12, 2026\n\n\nAndreas Busjahn\n\n\n\n\n\nNo matching items"
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "xrayvalley datascience",
+    "section": "",
+    "text": "Welcome to xrayvalley datascience, owned and operated by Dr. Andreas Busjahn\nMore than 20 years of experience in providing professional services in the field of data science\nAssistance in research and development by sample size estimation, planning and conducting statistical evaluation, data visualizations, and exploratory data mining\nCustomized seminars on statistical analyses and machine learning as well as introductory classes in the use of R, a standard tool in scientific data analytics\nSee my publications or read the blog."
+  },
+  {
     "objectID": "publications.html",
     "href": "publications.html",
     "title": "Publications",
     "section": "",
-    "text": "Generated from references.bib and grouped by year (see scripts/build-publications.R). To add a publication, edit the bib file and re-render."
+    "text": "Scientific papers were I contributed to the data analyses:"
   },
   {
     "objectID": "publications.html#sec-2026",
@@ -257,47 +327,5 @@
     "title": "Publications",
     "section": "1989",
     "text": "1989\nRichter-Heinrich, E., Homuth, V., Busjahn, A., Heinrich, B., Knust, U., & Wiedemann, R. (1989). Psychophysiological aspects of hypertention in diagnostics and treatment. International Journal of Psychophysiology, 7(2-4), 371. https://doi.org/10.1016/0167-8760(89)90302-4"
-  },
-  {
-    "objectID": "posts/second-post/index.html",
-    "href": "posts/second-post/index.html",
-    "title": "A post with code",
-    "section": "",
-    "text": "summary(cars)\n\n     speed           dist       \n Min.   : 4.0   Min.   :  2.00  \n 1st Qu.:12.0   1st Qu.: 26.00  \n Median :15.0   Median : 36.00  \n Mean   :15.4   Mean   : 42.98  \n 3rd Qu.:19.0   3rd Qu.: 56.00  \n Max.   :25.0   Max.   :120.00"
-  },
-  {
-    "objectID": "blog.html",
-    "href": "blog.html",
-    "title": "Blog",
-    "section": "",
-    "text": "A post with code\n\n\n\ncode\n\n\n\n\nExample with an executable cell.\n\n\n\n\n\n\nDec 13, 2026\n\n\n\n\n\n\n\n\n\n\n\n\nWelcome to my blog\n\n\n\nnews\n\n\n\n\nTransitions from HealthTwiSt\n\n\n\n\n\n\nDec 12, 2026\n\n\nAndreas Busjahn\n\n\n\n\n\nNo matching items"
-  },
-  {
-    "objectID": "about.html",
-    "href": "about.html",
-    "title": "About",
-    "section": "",
-    "text": "xrayvalley datascience Owner Dr. Andreas Busjahn\nD-16341 Panketal, Heinestr. 18\n+49 172 3957424"
-  },
-  {
-    "objectID": "index.html",
-    "href": "index.html",
-    "title": "xrayvalley datascience",
-    "section": "",
-    "text": "Welcome to xrayvalley datascience, owned and operated by Dr. Andreas Busjahn\nMore than 20 years of experience in providing professional services in the field of data science\nAssistance in research and development by sample size estimation, planning and conducting statistical evaluation, data visualizations, and exploratory data mining\nCustomized seminars on statistical analyses and machine learning as well as introductory classes in the use of R, a standard tool in scientific data analytics\nSee my publications or read the blog."
-  },
-  {
-    "objectID": "posts/welcome/index.html",
-    "href": "posts/welcome/index.html",
-    "title": "Welcome to my blog",
-    "section": "",
-    "text": "Welcome to the new home of my professional services as a data scientist / data janitor. Currently I am in the process of transitioning from HealthTwiSt GmbH into my new venture. Why xrayvalley datascience? My neighborhood has the name Röntgental in reference to Gustav Röntgen, I took the name rather literally as xray valley."
-  },
-  {
-    "objectID": "about.html#privacy-policy",
-    "href": "about.html#privacy-policy",
-    "title": "About",
-    "section": "Privacy Policy:",
-    "text": "Privacy Policy:\nDiese Datenschutzerklärung soll die Nutzer dieser Website gemäß Bundesdatenschutzgesetz und Telemediengesetz über die Art, den Umfang und den Zweck der Erhebung und Verwendung personenbezogener Daten durch den Websitebetreiber informieren. Der Websitebetreiber nimmt Ihren Datenschutz sehr ernst und behandelt Ihre personenbezogenen Daten vertraulich und entsprechend der gesetzlichen Vorschriften. Bedenken Sie, dass die Datenübertragung im Internet grundsätzlich mit Sicherheitslücken bedacht sein kann. Ein vollumfänglicher Schutz vor dem Zugriff durch Fremde ist nicht realisierbar."
   }
 ]
