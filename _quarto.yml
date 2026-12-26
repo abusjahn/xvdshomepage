@@ -9,6 +9,8 @@ website:
     left:
       - href: index.qmd
         text: Home
+      - href: data-analytics.qmd
+        text: Data analytics
       - href: seminars.qmd
         text: Seminars
       - href: publications.qmd
