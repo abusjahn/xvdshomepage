@@ -4,7 +4,6 @@
 #quarto-content {
   font-size: 1.3rem;
 }
-
 #quarto-content h1.title,
 #quarto-content .about-entity .about-name,
 #quarto-content .title {
@@ -29,18 +28,41 @@ body.quarto-light #title-block-header.quarto-title-block:has(.quarto-title-meta)
 body.quarto-light #title-block-header.quarto-title-block:has(.quarto-title-meta) .quarto-title-meta-heading,
 body.quarto-light #title-block-header.quarto-title-block:has(.quarto-title-meta) .quarto-title-meta-contents,
 body.quarto-light #title-block-header.quarto-title-block:has(.quarto-title-meta) .description {
-  color: #f0a963;
+  color: #8B4500;
 }
 
 /* About-page link buttons (Email, GitHub) */
 .quarto-about-jolla .about-link {
   background-color: rgba(255, 255, 255, 0.85);
   color: #8B4500;
-  border: 2px solid #f0a963;
+  border: 2px solid #8B4500;
   border-radius: 6px;
 }
-
 .quarto-about-jolla .about-link:hover {
-  background-color: #f0a963;
+  background-color: #8B4500;
   color: #ffffff;
+}
+
+/* Reduce top spacing of about-template pages (home, seminars) */
+div.quarto-about-jolla {
+  margin-top: 2rem;
+}
+
+/* Site-wide background image and content panel */
+body {
+  background-image: url("images/ws_ridges2.jpg");
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+  background-repeat: no-repeat;
+}
+#quarto-content {
+  background-color: rgba(255, 255, 255, 0.45);
+  border-radius: 8px;
+  padding: 1rem 2rem;
+}
+
+/* Dark mode: dark content panel so light text stays readable */
+body.quarto-dark #quarto-content {
+  background-color: rgba(0, 0, 0, 0.65);
 }
