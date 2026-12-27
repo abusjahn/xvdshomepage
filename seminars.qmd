@@ -3,6 +3,14 @@ title: "Seminars on R and statistics"
 title-block-banner: images/chart.png
 ---
 
+```{=html}
+<style>
+body {
+  background-image: url("images/seminars.jpg");
+}
+</style>
+```
+
 **You want to better understand data analysis or want do it yourself? Learn basics and advanced topics of statistics. Get a head-start in the use of R, the Swiss army knife of data science.**
 
 Understanding statistical results or conducting analyses in-house requires competences. We provide customized seminars on basic and advanced statistical analyses as well as introductory classes in the use of R, a script language becoming increasingly the standard tool in scientific data analytics. These seminars provide basic knowledge on descriptive statistics and hypothesis testing. Topics covered typically include:

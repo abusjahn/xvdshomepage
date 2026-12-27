@@ -1,11 +1,14 @@
 project:
   type: website
   output-dir: docs
+  resources:
+    - images/*
   pre-render: Rscript scripts/build-publications.R
 
 website:
   title: "xrayvalley datascience"
   navbar:
+    pinned: true
     left:
       - href: index.qmd
         text: Home

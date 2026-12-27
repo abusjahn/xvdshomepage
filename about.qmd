@@ -1,10 +1,14 @@
 ---
-title: "About"
+title: "xrayvalley datascience"
+title-block-banner: images/chart.png
 ---
+## Owner: 
 
-xrayvalley datascience Owner Dr. Andreas Busjahn
+Dr. Andreas Busjahn
 
-D-16341 Panketal, Heinestr. 18  
+D-16341 Panketal
+
+Heinestr. 18
 
 +49 172 3957424
 

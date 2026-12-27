@@ -44,14 +44,21 @@
   {
     "objectID": "about.html",
     "href": "about.html",
-    "title": "About",
+    "title": "xrayvalley datascience",
     "section": "",
-    "text": "xrayvalley datascience Owner Dr. Andreas Busjahn\nD-16341 Panketal, Heinestr. 18\n+49 172 3957424"
+    "text": "Dr. Andreas Busjahn\nD-16341 Panketal\nHeinestr. 18\n+49 172 3957424"
+  },
+  {
+    "objectID": "about.html#owner",
+    "href": "about.html#owner",
+    "title": "xrayvalley datascience",
+    "section": "",
+    "text": "Dr. Andreas Busjahn\nD-16341 Panketal\nHeinestr. 18\n+49 172 3957424"
   },
   {
     "objectID": "about.html#privacy-policy",
     "href": "about.html#privacy-policy",
-    "title": "About",
+    "title": "xrayvalley datascience",
     "section": "Privacy Policy:",
     "text": "Privacy Policy:\nDiese Datenschutzerklärung soll die Nutzer dieser Website gemäß Bundesdatenschutzgesetz und Telemediengesetz über die Art, den Umfang und den Zweck der Erhebung und Verwendung personenbezogener Daten durch den Websitebetreiber informieren. Der Websitebetreiber nimmt Ihren Datenschutz sehr ernst und behandelt Ihre personenbezogenen Daten vertraulich und entsprechend der gesetzlichen Vorschriften. Bedenken Sie, dass die Datenübertragung im Internet grundsätzlich mit Sicherheitslücken bedacht sein kann. Ein vollumfänglicher Schutz vor dem Zugriff durch Fremde ist nicht realisierbar."
   },

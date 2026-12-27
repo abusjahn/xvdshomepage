@@ -2,7 +2,7 @@
 title: "xrayvalley datascience"
 about:
   template: jolla
-  image: images/profile.png
+#  image: images/profile.png
   links:
     - icon: envelope
       text: Email
